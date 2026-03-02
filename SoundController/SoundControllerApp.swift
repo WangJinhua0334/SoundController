@@ -1,17 +1,12 @@
-//
-//  SoundControllerApp.swift
-//  SoundController
-//
-//  Created by 王志伟 on 2026/3/1.
-//
-
 import SwiftUI
 
 @main
 struct SoundControllerApp: App {
+    @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+
     var body: some Scene {
-        WindowGroup {
-            ContentView()
+        Settings {
+            EmptyView()
         }
     }
 }
